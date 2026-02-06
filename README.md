@@ -41,7 +41,7 @@
     // When YES is clicked, redirect to Canva memories
     yesBtn.addEventListener('click', () => {
         alert("I knew it! Let's look at some memories... 🥰");
-        window.location.href = "PASTE_YOUR_CANVA_LINK_HERE";
+        window.location.href = "(https://www.canva.com/design/DAHAkNeRBgY/viv3qIZ6xiky6oGWjThykA/watch?utm_content=DAHAkNeRBgY&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=h241e0f15db)";
     });
 </script>
 
